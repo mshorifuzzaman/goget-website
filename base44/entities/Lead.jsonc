@@ -1,0 +1,78 @@
+{
+  "name": "Lead",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Lead's full name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Lead's email address"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Lead's phone number"
+    },
+    "business_name": {
+      "type": "string",
+      "description": "Business name"
+    },
+    "business_type": {
+      "type": "string",
+      "description": "Industry or business type"
+    },
+    "message": {
+      "type": "string",
+      "description": "Message or notes from the lead"
+    },
+    "lead_type": {
+      "type": "string",
+      "enum": [
+        "Booking Request",
+        "Contact Form",
+        "Lead Magnet",
+        "$149 Offer",
+        "Free Consultation",
+        "Other"
+      ],
+      "default": "Contact Form",
+      "description": "How the lead was captured"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "New",
+        "Contacted",
+        "Qualified",
+        "Converted",
+        "Lost"
+      ],
+      "default": "New",
+      "description": "Lead status"
+    },
+    "source_page": {
+      "type": "string",
+      "description": "Which page the lead came from"
+    },
+    "preferred_date": {
+      "type": "string",
+      "description": "Preferred appointment date"
+    },
+    "preferred_time": {
+      "type": "string",
+      "description": "Preferred appointment time"
+    },
+    "notes": {
+      "type": "string",
+      "description": "Internal notes"
+    },
+    "checklist_requested": {
+      "type": "string",
+      "description": "Whether a checklist was requested"
+    }
+  },
+  "required": [
+    "email"
+  ]
+}
